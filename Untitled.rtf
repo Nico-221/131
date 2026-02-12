@@ -1,0 +1,192 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2821
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww34000\viewh21400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="en">\
+<head>\
+<meta charset="UTF-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\
+<title>For Babii \uc0\u55357 \u56464 </title>\
+\
+<style>\
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins:wght@300&display=swap');\
+\
+body \{\
+  margin: 0;\
+  height: 100vh;\
+  overflow: hidden;\
+  display: flex;\
+  justify-content: center;\
+  align-items: center;\
+  background: linear-gradient(to bottom, #1e1e2f, #3a3a5f);\
+  font-family: 'Poppins', sans-serif;\
+  color: white;\
+  text-align: center;\
+  position: relative;\
+\}\
+\
+/* Stars */\
+.star \{\
+  position: absolute;\
+  width: 2px;\
+  height: 2px;\
+  background: white;\
+  border-radius: 50%;\
+  opacity: 0.8;\
+  animation: twinkle 2s infinite alternate;\
+\}\
+\
+@keyframes twinkle \{\
+  from \{ opacity: 0.2; \}\
+  to \{ opacity: 1; \}\
+\}\
+\
+/* Card */\
+.card \{\
+  background: rgba(255, 240, 245, 0.1);\
+  backdrop-filter: blur(15px);\
+  padding: 50px;\
+  border-radius: 25px;\
+  box-shadow: 0 20px 60px rgba(0,0,0,0.4);\
+  max-width: 420px;\
+  z-index: 2;\
+  border: 1px solid rgba(255,255,255,0.2);\
+\}\
+\
+h2 \{\
+  font-family: 'Playfair Display', serif;\
+  color: #ffb6c1;\
+  margin-bottom: 10px;\
+  font-size: 26px;\
+\}\
+\
+.bouquet \{\
+  font-size: 70px;\
+  margin: 15px 0;\
+  animation: float 3s ease-in-out infinite;\
+\}\
+\
+img \{\
+  width: 120px;\
+  border-radius: 15px;\
+  margin: 15px 0;\
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);\
+\}\
+\
+button \{\
+  margin-top: 20px;\
+  padding: 10px 20px;\
+  border: none;\
+  border-radius: 25px;\
+  background: #ff8fab;\
+  color: white;\
+  cursor: pointer;\
+  transition: 0.3s;\
+\}\
+\
+button:hover \{\
+  background: #ff4f81;\
+  transform: scale(1.05);\
+\}\
+\
+#surprise \{\
+  display: none;\
+  margin-top: 15px;\
+  color: #ffd1dc;\
+  font-style: italic;\
+\}\
+\
+/* Floating bouquet */\
+@keyframes float \{\
+  0% \{ transform: translateY(0px); \}\
+  50% \{ transform: translateY(-12px); \}\
+  100% \{ transform: translateY(0px); \}\
+\}\
+\
+/* Petals */\
+.petal \{\
+  position: absolute;\
+  top: -10px;\
+  font-size: 20px;\
+  animation: fall linear infinite;\
+  opacity: 0.8;\
+\}\
+\
+@keyframes fall \{\
+  to \{\
+    transform: translateY(110vh) rotate(360deg);\
+  \}\
+\}\
+</style>\
+</head>\
+\
+<body>\
+\
+<audio id="bgMusic" loop>\
+  <source src="https://cdn.pixabay.com/audio/2022/10/30/audio_946f6b0c62.mp3" type="audio/mpeg">\
+</audio>\
+\
+<div class="card">\
+  <h2>For Babii \uc0\u55357 \u56460 </h2>\
+\
+  <div class="bouquet">\uc0\u55357 \u56464 </div>\
+\
+  <!-- Replace with your own photo if you want -->\
+  <img src="https://video.fmnl17-1.fna.fbcdn.net/v/t69.46293-2/629316640_1291323352931474_406518472428581966_n.?stp=dst-jpg_s960x960_tt6&_nc_cat=100&ccb=1-7&_nc_sid=942482&_nc_ohc=7z1z67ELm8kQ7kNvwESmUWP&_nc_oc=Adl1AUl6HOFtA6YPpXz9ZG_WZ1iPf6xBVu8EjHStlcZo8pR3Wu29W29eZzv0re3K5zg&_nc_zt=28&_nc_ht=video.fmnl17-1.fna&_nc_gid=uJmzA5Wf1w2m98tumagCLA&oh=03_Q7cD4gFpu9Al0hml7JHlQm6iTpJUk3fjGVAXMqvhqXYHAoDU1w&oe=698FDC2D" alt="Us">\
+\
+  <p>\
+    Babii, I\'92m sorry I can\'92t give you real flowers kasi you're super far away...  \
+    <br><br>\
+    Pero here \uc0\u55357 \u56469   \
+    Even from miles away, you deserve something beautiful.\
+  </p>\
+\
+  <button onclick="showSurprise()">Click for Surprise Babii \uc0\u55357 \u56470 </button>\
+\
+  <div id="surprise">\
+    Babii, if I could, I\'92d send you a whole garden under the stars. \uc0\u55356 \u57143 \u10024   \
+    Until then, I\'92m sending you my love every single day. \uc0\u55357 \u56471 \
+  </div>\
+</div>\
+\
+<script>\
+function showSurprise() \{\
+  document.getElementById("surprise").style.display = "block";\
+  document.getElementById("bgMusic").play();\
+\}\
+\
+function createPetal() \{\
+  const petal = document.createElement("div");\
+  petal.classList.add("petal");\
+  petal.innerHTML = "\uc0\u55356 \u57144 ";\
+\
+  petal.style.left = Math.random() * 100 + "vw";\
+  petal.style.animationDuration = (Math.random() * 5 + 5) + "s";\
+  petal.style.fontSize = (Math.random() * 15 + 15) + "px";\
+\
+  document.body.appendChild(petal);\
+\
+  setTimeout(() => \{\
+    petal.remove();\
+  \}, 10000);\
+\}\
+\
+setInterval(createPetal, 300);\
+\
+for (let i = 0; i < 100; i++) \{\
+  let star = document.createElement("div");\
+  star.classList.add("star");\
+  star.style.top = Math.random() * 100 + "vh";\
+  star.style.left = Math.random() * 100 + "vw";\
+  star.style.animationDuration = (Math.random() * 3 + 1) + "s";\
+  document.body.appendChild(star);\
+\}\
+</script>\
+\
+</body>\
+</html>\
+}
